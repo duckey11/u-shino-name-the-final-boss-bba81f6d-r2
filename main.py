@@ -38,6 +38,7 @@ def main() -> None:
         os.makedirs(output_dir, exist_ok=True)
 
     path = os.path.join(output_dir, OUTPUT_FILE)
+    # No trailing newline: entry.txt stays exactly the 16-character name.
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(BOSS_NAME)
     try:
